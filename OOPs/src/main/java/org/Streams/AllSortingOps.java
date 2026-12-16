@@ -7,10 +7,10 @@ import java.util.List;
 public class AllSortingOps {
     public static void main(String[] args) {
         Employee[] employees = {
-                new Employee(1,"John", "HR",10000000),
-                new Employee(2,"Jane", "DEV",20000),
-                new Employee(3,"Bob", "IT",50000),
-                new Employee(4,"Alice", "TEST", 90000)
+                new Employee(1,"John", "HR",50000),
+                new Employee(2,"Jane", "DEV",60000),
+                new Employee(3,"Bob", "IT",70000),
+                new Employee(4,"Alice", "TEST", 80000)
         };
         System.out.println("***** Ascending order ***********");
         //Ascending order
@@ -32,6 +32,6 @@ public class AllSortingOps {
       List<Employee>list2=  Arrays.stream(employees)
               .sorted(Comparator.comparingDouble(Employee::getSalary)
                       .thenComparing(Employee::getName)).toList();
-      list2.forEach(e-> System.out.println(e.getName()+" "+e.getSalary()));
+      list2.forEach(e-> System.out.println(e.getName()+" "+e.getSalary() + " "+ e.getDepartment()));
     }
 }
