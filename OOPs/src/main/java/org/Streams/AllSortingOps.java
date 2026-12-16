@@ -7,7 +7,7 @@ import java.util.List;
 public class AllSortingOps {
     public static void main(String[] args) {
         Employee[] employees = {
-                new Employee(1,"John", "HR",50000),
+                new Employee(1,"John", "HR",80000),
                 new Employee(2,"Jane", "DEV",60000),
                 new Employee(3,"Bob", "IT",70000),
                 new Employee(4,"Alice", "TEST", 80000)
